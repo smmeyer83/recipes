@@ -1,5 +1,5 @@
 /* Recipe Library service worker. build.py maintains CACHE_VERSION and PRECACHE. */
-const CACHE_VERSION = 3; // hash:3f43a33aba
+const CACHE_VERSION = 4; // hash:10e8a5b436
 const CACHE = 'recipes-v' + CACHE_VERSION;
 const PRECACHE = [
   "./",
